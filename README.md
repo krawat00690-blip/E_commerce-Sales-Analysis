@@ -1,4 +1,4 @@
-# E-commerce Business Analysis Using SQL
+# E-commerce Business Analysis
 
 Developed an E-commerce Business Analysis project using Microsoft SQL Server to explore business performance through structured data analysis. The project focuses on understanding customer purchasing behaviour, evaluating product and category performance, analysing order and payment trends, and identifying revenue patterns.
 
